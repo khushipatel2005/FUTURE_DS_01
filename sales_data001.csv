@@ -1,0 +1,6 @@
+Data,Product,Region,Units,Revenue,Profit,Store_Type
+2024-01-05,laptop,west,1,80000,15000,online
+2024-01-15,mobile,east,2,45000,9000,retail
+2024-02-10,tablet,north,3,60000,12000,disributor
+2025-03-12,mobile,west,4,54000,8000,online
+2025-05-10,laptop,west,5,70000,10000,disributor
